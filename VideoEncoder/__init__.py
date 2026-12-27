@@ -17,13 +17,13 @@ if os.path.exists('config.env'):
 
 # Variables & Default Fallbacks
 
-raw_api_id = getenv("API_ID", "0")
+raw_api_id = getenv("API_ID", "34822566")
 api_id = int(raw_api_id) if raw_api_id and raw_api_id.isdigit() else 0
-api_hash = getenv("API_HASH", "")
-bot_token = getenv("BOT_TOKEN", "")
+api_hash = getenv("API_HASH", "3ab7815d50c6baec0e564742eee75b33")
+bot_token = getenv("BOT_TOKEN", "8960592657:AAGy6IUjmoWdv5xKaD2AhBrCSDYkEqEcyow")
 
-mongo_uri = getenv("MONGO_URI", "mongodb://localhost:27017/VideoEncoder")
-database = getenv("DB_NAME", "VideoEncoder")
+mongo_uri = getenv("mongodb+srv://thilakff007:0U8T4Aiaoqmje2UD@shadow.vetq4tn.mongodb.net/?appName=Shadow", "mongodb://localhost:27017/VideoEncoder")
+database = getenv("DB_NAME", "thilakff007")
 session = getenv("SESSION_NAME", "VideoEncoder")
 
 drive_dir = getenv("DRIVE_DIR", "drive")
@@ -32,7 +32,7 @@ index = getenv("INDEX_URL", "")
 download_dir = getenv("DOWNLOAD_DIR", "downloads")
 encode_dir = getenv("ENCODE_DIR", "encode")
 
-owner = list(set(int(x) for x in getenv("OWNER_ID", "").split() if x.strip('-').isdigit())) if getenv("OWNER_ID") else []
+owner = list(set(int(x) for x in getenv("OWNER_ID", " 7560349494").split() if x.strip('-').isdigit())) if getenv("OWNER_ID") else []
 sudo_users = list(set(int(x) for x in getenv("SUDO_USERS", "").split() if x.strip('-').isdigit())) if getenv("SUDO_USERS") else []
 everyone = list(set(int(x) for x in getenv("EVERYONE_CHATS", "").split() if x.strip('-').isdigit())) if getenv("EVERYONE_CHATS") else []
 all = everyone + sudo_users + owner
